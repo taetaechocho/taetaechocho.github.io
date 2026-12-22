@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "entries": [
   {
    "id": "mxd2oudxgbik",
@@ -56,6 +56,13 @@
    "child": "태태",
    "kind": "처음",
    "text": "터미타임중 쉴 수 있게 됨"
+  },
+  {
+   "id": "f1223sleep",
+   "date": "2026-12-23",
+   "child": "태태",
+   "kind": "처음",
+   "text": "첫 통잠"
   }
  ],
  "photos": []
