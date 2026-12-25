@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "entries": [
   {
    "id": "mxd2oudxgbik",
@@ -63,6 +63,13 @@
    "child": "태태",
    "kind": "처음",
    "text": "첫 통잠"
+  },
+  {
+   "id": "f1225roll",
+   "date": "2026-12-25",
+   "child": "태태",
+   "kind": "처음",
+   "text": "처음으로 스스로 뒤집기 시도"
   }
  ],
  "photos": []
